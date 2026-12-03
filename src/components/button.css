@@ -1,0 +1,14 @@
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #b9a7d9;
+  color: #302943;
+  cursor: pointer;
+}
+
+.equal {
+  background-color:red;
+  color: white;
+}

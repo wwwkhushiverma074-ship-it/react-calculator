@@ -1,0 +1,15 @@
+.calculator {
+  width: 360px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #302943;
+  border-radius: 22px;
+  box-shadow: 0 10px 25px #999;
+}
+
+.calculator h1 {
+  text-align: center;
+  font-size: 25px;
+  color: white;
+  margin-bottom: 25px;
+}
