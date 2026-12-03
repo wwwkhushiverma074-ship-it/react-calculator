@@ -1,4 +1,4 @@
-import "./Display.css";
+import "./display.css";
 function Display(props) {
   return (
     <div className="display">

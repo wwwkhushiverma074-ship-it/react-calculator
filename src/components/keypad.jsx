@@ -1,4 +1,4 @@
-import "./Keypad.css";
+import "./keypad.css";
 import Button from "./Button";
 
 function Keypad(props) {
