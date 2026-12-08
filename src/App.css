@@ -1,5 +1,5 @@
 .calculator {
-  width: 360px;
+  width: min(360px, calc(100vw - 32px));
   margin: 50px auto;
   padding: 25px;
   background-color: #302943;
@@ -12,4 +12,15 @@
   font-size: 25px;
   color: white;
   margin-bottom: 25px;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 20px;
+    margin: 16px auto;
+  }
+
+  .calculator h1 {
+    font-size: 22px;
+  }
 }

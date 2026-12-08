@@ -19,4 +19,5 @@
   font-size: 32px;
   font-weight: bold;
   min-height: 40px;
+  overflow-wrap: anywhere;
 }
